@@ -1,7 +1,6 @@
 # KairosLearn
 
 [![CI](https://github.com/bilalhussainx/grokking/actions/workflows/ci.yml/badge.svg)](https://github.com/bilalhussainx/grokking/actions/workflows/ci.yml)
-![Unit tests](https://img.shields.io/badge/unit%20tests-1%2C277%20passing-brightgreen)
 ![Next.js 16](https://img.shields.io/badge/Next.js-16-black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6)
 
